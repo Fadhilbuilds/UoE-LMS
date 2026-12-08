@@ -1,0 +1,6 @@
+{
+  "name": "Chepkoilel University Library System",
+  "description": "Library Management System, Online Public Access Catalog (OPAC), Circulation Desk, and Thesis Clearance Tracker for Chepkoilel University (University of Eldoret – Chepkoilel Campus), Eldoret, Kenya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
